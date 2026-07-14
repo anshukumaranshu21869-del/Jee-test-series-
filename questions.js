@@ -154,6 +154,332 @@ const TEST_BANK = [
   }
 ];
 
+/* ============================================================
+   CHAPTER-WISE PYQ SYSTEM — 2019 to 2026
+   Original demo data + scalable PYQ architecture
+============================================================ */
+
+const PYQ_BANK = [
+  {
+    id: "pyq-2024-phy-kin-001",
+    year: 2024,
+    session: "January",
+    shift: "Demo Shift",
+    subject: "physics",
+    chapter: "Kinematics",
+    type: "mcq",
+    marks: 4,
+    negMarks: 1,
+    difficulty: "Medium",
+    sourceType: "PYQ-style original demo",
+    question:
+      "A particle starts from rest and moves with uniform acceleration 2 m/s². The distance covered in the 4th second is:",
+    options: ["5 m", "6 m", "7 m", "8 m"],
+    correctOption: 2,
+    explanation:
+      "Distance in nth second is sₙ = u + (a/2)(2n−1). Here u = 0, a = 2, n = 4, so s₄ = 1×7 = 7 m."
+  },
+  {
+    id: "pyq-2023-phy-nlm-001",
+    year: 2023,
+    session: "April",
+    shift: "Demo Shift",
+    subject: "physics",
+    chapter: "Laws of Motion",
+    type: "numerical",
+    marks: 4,
+    negMarks: 1,
+    difficulty: "Easy",
+    sourceType: "PYQ-style original demo",
+    question:
+      "A force of 24 N acts on a body of mass 6 kg. Find the acceleration in m/s².",
+    correctValue: 4,
+    tolerance: 0.01,
+    explanation:
+      "Using Newton's second law, F = ma. Therefore, a = F/m = 24/6 = 4 m/s²."
+  },
+  {
+    id: "pyq-2022-phy-current-001",
+    year: 2022,
+    session: "June",
+    shift: "Demo Shift",
+    subject: "physics",
+    chapter: "Current Electricity",
+    type: "mcq",
+    marks: 4,
+    negMarks: 1,
+    difficulty: "Medium",
+    sourceType: "PYQ-style original demo",
+    question:
+      "Two resistors 6 Ω and 3 Ω are connected in parallel. Their equivalent resistance is:",
+    options: ["2 Ω", "3 Ω", "6 Ω", "9 Ω"],
+    correctOption: 0,
+    explanation:
+      "For parallel combination, 1/R = 1/6 + 1/3 = 1/6 + 2/6 = 3/6 = 1/2. Hence R = 2 Ω."
+  },
+  {
+    id: "pyq-2021-chem-mole-001",
+    year: 2021,
+    session: "March",
+    shift: "Demo Shift",
+    subject: "chemistry",
+    chapter: "Mole Concept",
+    type: "mcq",
+    marks: 4,
+    negMarks: 1,
+    difficulty: "Easy",
+    sourceType: "PYQ-style original demo",
+    question:
+      "Number of moles present in 11 g of CO₂ is:",
+    options: ["0.25 mol", "0.50 mol", "1.00 mol", "2.00 mol"],
+    correctOption: 0,
+    explanation:
+      "Molar mass of CO₂ = 44 g/mol. Moles = given mass / molar mass = 11/44 = 0.25 mol."
+  },
+  {
+    id: "pyq-2020-chem-bonding-001",
+    year: 2020,
+    session: "September",
+    shift: "Demo Shift",
+    subject: "chemistry",
+    chapter: "Chemical Bonding",
+    type: "mcq",
+    marks: 4,
+    negMarks: 1,
+    difficulty: "Medium",
+    sourceType: "PYQ-style original demo",
+    question:
+      "The shape of BF₃ molecule is:",
+    options: ["Linear", "Trigonal planar", "Tetrahedral", "Trigonal pyramidal"],
+    correctOption: 1,
+    explanation:
+      "BF₃ has three bond pairs around boron and no lone pair, so its shape is trigonal planar."
+  },
+  {
+    id: "pyq-2019-chem-periodic-001",
+    year: 2019,
+    session: "January",
+    shift: "Demo Shift",
+    subject: "chemistry",
+    chapter: "Periodic Table",
+    type: "mcq",
+    marks: 4,
+    negMarks: 1,
+    difficulty: "Easy",
+    sourceType: "PYQ-style original demo",
+    question:
+      "Across a period from left to right, atomic radius generally:",
+    options: ["Increases", "Decreases", "Remains same", "First increases then decreases"],
+    correctOption: 1,
+    explanation:
+      "Across a period effective nuclear charge increases, so atomic radius generally decreases."
+  },
+  {
+    id: "pyq-2025-maths-quad-001",
+    year: 2025,
+    session: "January",
+    shift: "Demo Shift",
+    subject: "maths",
+    chapter: "Quadratic Equations",
+    type: "mcq",
+    marks: 4,
+    negMarks: 1,
+    difficulty: "Easy",
+    sourceType: "PYQ-style original demo",
+    question:
+      "If roots of x² − 7x + 10 = 0 are α and β, then α + β equals:",
+    options: ["5", "7", "10", "17"],
+    correctOption: 1,
+    explanation:
+      "For ax² + bx + c = 0, sum of roots = −b/a. Here α + β = 7."
+  },
+  {
+    id: "pyq-2024-maths-limits-001",
+    year: 2024,
+    session: "April",
+    shift: "Demo Shift",
+    subject: "maths",
+    chapter: "Limits & Derivatives",
+    type: "mcq",
+    marks: 4,
+    negMarks: 1,
+    difficulty: "Easy",
+    sourceType: "PYQ-style original demo",
+    question:
+      "The value of lim x→0 (tan x)/x is:",
+    options: ["0", "1", "2", "Does not exist"],
+    correctOption: 1,
+    explanation:
+      "This is a standard trigonometric limit. lim x→0 tan x / x = 1."
+  },
+  {
+    id: "pyq-2026-maths-diff-001",
+    year: 2026,
+    session: "January",
+    shift: "Demo Shift",
+    subject: "maths",
+    chapter: "Differentiation",
+    type: "numerical",
+    marks: 4,
+    negMarks: 1,
+    difficulty: "Medium",
+    sourceType: "PYQ-style original demo",
+    question:
+      "If f(x) = x² + 3x, find f'(2).",
+    correctValue: 7,
+    tolerance: 0.01,
+    explanation:
+      "f'(x) = 2x + 3. At x = 2, f'(2) = 4 + 3 = 7."
+  }
+];
+
+/* Add PYQ questions into main question bank */
+PYQ_BANK.forEach((q) => {
+  if (!QUESTION_BANK[q.subject]) QUESTION_BANK[q.subject] = [];
+  const alreadyExists = QUESTION_BANK[q.subject].some((old) => old.id === q.id);
+  if (!alreadyExists) QUESTION_BANK[q.subject].push(q);
+});
+
+/* Chapter-wise PYQ test cards */
+const PYQ_TESTS = [
+  {
+    id: "pyq-phy-kinematics-2019-2026",
+    type: "pyq-chapter",
+    section: "Previous Year Papers",
+    title: "PYQ 2019–2026: Physics — Kinematics",
+    description: "Chapter-wise PYQ practice set for Kinematics from JEE Main 2019–2026 pattern.",
+    subjects: ["physics"],
+    chapter: "Kinematics",
+    yearFrom: 2019,
+    yearTo: 2026,
+    duration: 900,
+    difficulty: "PYQ"
+  },
+  {
+    id: "pyq-phy-laws-2019-2026",
+    type: "pyq-chapter",
+    section: "Previous Year Papers",
+    title: "PYQ 2019–2026: Physics — Laws of Motion",
+    description: "Chapter-wise PYQ practice set for Laws of Motion.",
+    subjects: ["physics"],
+    chapter: "Laws of Motion",
+    yearFrom: 2019,
+    yearTo: 2026,
+    duration: 900,
+    difficulty: "PYQ"
+  },
+  {
+    id: "pyq-phy-current-2019-2026",
+    type: "pyq-chapter",
+    section: "Previous Year Papers",
+    title: "PYQ 2019–2026: Physics — Current Electricity",
+    description: "Chapter-wise PYQ practice set for Current Electricity.",
+    subjects: ["physics"],
+    chapter: "Current Electricity",
+    yearFrom: 2019,
+    yearTo: 2026,
+    duration: 900,
+    difficulty: "PYQ"
+  },
+  {
+    id: "pyq-chem-mole-2019-2026",
+    type: "pyq-chapter",
+    section: "Previous Year Papers",
+    title: "PYQ 2019–2026: Chemistry — Mole Concept",
+    description: "Chapter-wise PYQ practice set for Mole Concept.",
+    subjects: ["chemistry"],
+    chapter: "Mole Concept",
+    yearFrom: 2019,
+    yearTo: 2026,
+    duration: 900,
+    difficulty: "PYQ"
+  },
+  {
+    id: "pyq-chem-bonding-2019-2026",
+    type: "pyq-chapter",
+    section: "Previous Year Papers",
+    title: "PYQ 2019–2026: Chemistry — Chemical Bonding",
+    description: "Chapter-wise PYQ practice set for Chemical Bonding.",
+    subjects: ["chemistry"],
+    chapter: "Chemical Bonding",
+    yearFrom: 2019,
+    yearTo: 2026,
+    duration: 900,
+    difficulty: "PYQ"
+  },
+  {
+    id: "pyq-chem-periodic-2019-2026",
+    type: "pyq-chapter",
+    section: "Previous Year Papers",
+    title: "PYQ 2019–2026: Chemistry — Periodic Table",
+    description: "Chapter-wise PYQ practice set for Periodic Table.",
+    subjects: ["chemistry"],
+    chapter: "Periodic Table",
+    yearFrom: 2019,
+    yearTo: 2026,
+    duration: 900,
+    difficulty: "PYQ"
+  },
+  {
+    id: "pyq-maths-quadratic-2019-2026",
+    type: "pyq-chapter",
+    section: "Previous Year Papers",
+    title: "PYQ 2019–2026: Maths — Quadratic Equations",
+    description: "Chapter-wise PYQ practice set for Quadratic Equations.",
+    subjects: ["maths"],
+    chapter: "Quadratic Equations",
+    yearFrom: 2019,
+    yearTo: 2026,
+    duration: 900,
+    difficulty: "PYQ"
+  },
+  {
+    id: "pyq-maths-limits-2019-2026",
+    type: "pyq-chapter",
+    section: "Previous Year Papers",
+    title: "PYQ 2019–2026: Maths — Limits & Derivatives",
+    description: "Chapter-wise PYQ practice set for Limits & Derivatives.",
+    subjects: ["maths"],
+    chapter: "Limits & Derivatives",
+    yearFrom: 2019,
+    yearTo: 2026,
+    duration: 900,
+    difficulty: "PYQ"
+  },
+  {
+    id: "pyq-maths-differentiation-2019-2026",
+    type: "pyq-chapter",
+    section: "Previous Year Papers",
+    title: "PYQ 2019–2026: Maths — Differentiation",
+    description: "Chapter-wise PYQ practice set for Differentiation.",
+    subjects: ["maths"],
+    chapter: "Differentiation",
+    yearFrom: 2019,
+    yearTo: 2026,
+    duration: 900,
+    difficulty: "PYQ"
+  }
+];
+
+/* Push PYQ tests into TEST_BANK */
+PYQ_TESTS.forEach((test) => {
+  const alreadyExists = TEST_BANK.some((old) => old.id === test.id);
+  if (!alreadyExists) TEST_BANK.push(test);
+});
+
+/* Updated smart question builder */
 function buildFlatQuestions(test) {
-  return test.subjects.flatMap((s) => QUESTION_BANK[s]);
+  let questions = test.subjects.flatMap((s) => QUESTION_BANK[s] || []);
+
+  if (test.type === "pyq-chapter") {
+    questions = questions.filter((q) => {
+      const sameChapter = q.chapter === test.chapter;
+      const hasYear = typeof q.year === "number";
+      const inYearRange =
+    hasYear && q.year >= test.yearFrom && q.year <= test.yearTo;
+      return sameChapter && inYearRange;
+    });
+  }
+
+  return questions;
 }
